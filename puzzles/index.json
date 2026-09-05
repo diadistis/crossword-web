@@ -1,0 +1,44 @@
+{
+ "puzzles": [
+  {
+   "id": "2026-09-04",
+   "collection": "daily",
+   "date": "2026-09-04",
+   "difficulty": "μέτριο",
+   "author": "Η σύνταξη",
+   "size": 15,
+   "words": 76,
+   "file": "puzzles/2026-09-04.json"
+  },
+  {
+   "id": "2026-09-03",
+   "collection": "daily",
+   "date": "2026-09-03",
+   "difficulty": "δύσκολο",
+   "author": "Η σύνταξη",
+   "size": 15,
+   "words": 76,
+   "file": "puzzles/2026-09-03.json"
+  },
+  {
+   "id": "2026-09-02",
+   "collection": "daily",
+   "date": "2026-09-02",
+   "difficulty": "μέτριο",
+   "author": "Η σύνταξη",
+   "size": 15,
+   "words": 76,
+   "file": "puzzles/2026-09-02.json"
+  },
+  {
+   "id": "2026-09-01",
+   "collection": "daily",
+   "date": "2026-09-01",
+   "difficulty": "εύκολο",
+   "author": "Η σύνταξη",
+   "size": 15,
+   "words": 76,
+   "file": "puzzles/2026-09-01.json"
+  }
+ ]
+}
