@@ -1,6 +1,16 @@
 {
  "puzzles": [
   {
+   "id": "2026-09-05",
+   "collection": "daily",
+   "date": "2026-09-05",
+   "difficulty": "μέτριο",
+   "author": "Η σύνταξη",
+   "size": 15,
+   "words": 72,
+   "file": "puzzles/2026-09-05.json"
+  },
+  {
    "id": "2026-09-04",
    "collection": "daily",
    "date": "2026-09-04",
