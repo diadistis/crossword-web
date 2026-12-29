@@ -1,54 +1,324 @@
 {
- "puzzles": [
-  {
-   "id": "2026-09-05",
-   "collection": "daily",
-   "date": "2026-09-05",
-   "difficulty": "μέτριο",
-   "author": "Η σύνταξη",
-   "size": 15,
-   "words": 72,
-   "file": "puzzles/2026-09-05.json"
-  },
-  {
-   "id": "2026-09-04",
-   "collection": "daily",
-   "date": "2026-09-04",
-   "difficulty": "μέτριο",
-   "author": "Η σύνταξη",
-   "size": 15,
-   "words": 76,
-   "file": "puzzles/2026-09-04.json"
-  },
-  {
-   "id": "2026-09-03",
-   "collection": "daily",
-   "date": "2026-09-03",
-   "difficulty": "δύσκολο",
-   "author": "Η σύνταξη",
-   "size": 15,
-   "words": 76,
-   "file": "puzzles/2026-09-03.json"
-  },
-  {
-   "id": "2026-09-02",
-   "collection": "daily",
-   "date": "2026-09-02",
-   "difficulty": "μέτριο",
-   "author": "Η σύνταξη",
-   "size": 15,
-   "words": 76,
-   "file": "puzzles/2026-09-02.json"
-  },
-  {
-   "id": "2026-09-01",
-   "collection": "daily",
-   "date": "2026-09-01",
-   "difficulty": "εύκολο",
-   "author": "Η σύνταξη",
-   "size": 15,
-   "words": 76,
-   "file": "puzzles/2026-09-01.json"
-  }
- ]
+  "puzzles": [
+    {
+      "id": "2027-01-15",
+      "collection": "daily",
+      "date": "2027-01-15",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-15.json"
+    },
+    {
+      "id": "2027-01-14",
+      "collection": "daily",
+      "date": "2027-01-14",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-14.json"
+    },
+    {
+      "id": "2027-01-13",
+      "collection": "daily",
+      "date": "2027-01-13",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-13.json"
+    },
+    {
+      "id": "2027-01-12",
+      "collection": "daily",
+      "date": "2027-01-12",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-12.json"
+    },
+    {
+      "id": "2027-01-11",
+      "collection": "daily",
+      "date": "2027-01-11",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-11.json"
+    },
+    {
+      "id": "2027-01-10",
+      "collection": "daily",
+      "date": "2027-01-10",
+      "difficulty": "δύσκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-10.json"
+    },
+    {
+      "id": "2027-01-09",
+      "collection": "daily",
+      "date": "2027-01-09",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-09.json"
+    },
+    {
+      "id": "2027-01-08",
+      "collection": "daily",
+      "date": "2027-01-08",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-08.json"
+    },
+    {
+      "id": "2027-01-07",
+      "collection": "daily",
+      "date": "2027-01-07",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 70,
+      "file": "puzzles/2027-01-07.json"
+    },
+    {
+      "id": "2027-01-06",
+      "collection": "daily",
+      "date": "2027-01-06",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-06.json"
+    },
+    {
+      "id": "2027-01-05",
+      "collection": "daily",
+      "date": "2027-01-05",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-05.json"
+    },
+    {
+      "id": "2027-01-04",
+      "collection": "daily",
+      "date": "2027-01-04",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-04.json"
+    },
+    {
+      "id": "2027-01-03",
+      "collection": "daily",
+      "date": "2027-01-03",
+      "difficulty": "δύσκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-03.json"
+    },
+    {
+      "id": "2027-01-02",
+      "collection": "daily",
+      "date": "2027-01-02",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-02.json"
+    },
+    {
+      "id": "2027-01-01",
+      "collection": "daily",
+      "date": "2027-01-01",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2027-01-01.json"
+    },
+    {
+      "id": "2026-12-31",
+      "collection": "daily",
+      "date": "2026-12-31",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-31.json"
+    },
+    {
+      "id": "2026-12-30",
+      "collection": "daily",
+      "date": "2026-12-30",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-30.json"
+    },
+    {
+      "id": "2026-12-29",
+      "collection": "daily",
+      "date": "2026-12-29",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-29.json"
+    },
+    {
+      "id": "2026-12-28",
+      "collection": "daily",
+      "date": "2026-12-28",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-28.json"
+    },
+    {
+      "id": "2026-12-27",
+      "collection": "daily",
+      "date": "2026-12-27",
+      "difficulty": "δύσκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-27.json"
+    },
+    {
+      "id": "2026-12-26",
+      "collection": "daily",
+      "date": "2026-12-26",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-26.json"
+    },
+    {
+      "id": "2026-12-25",
+      "collection": "daily",
+      "date": "2026-12-25",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-25.json"
+    },
+    {
+      "id": "2026-12-24",
+      "collection": "daily",
+      "date": "2026-12-24",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-24.json"
+    },
+    {
+      "id": "2026-12-23",
+      "collection": "daily",
+      "date": "2026-12-23",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-23.json"
+    },
+    {
+      "id": "2026-12-22",
+      "collection": "daily",
+      "date": "2026-12-22",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-22.json"
+    },
+    {
+      "id": "2026-12-21",
+      "collection": "daily",
+      "date": "2026-12-21",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-21.json"
+    },
+    {
+      "id": "2026-12-20",
+      "collection": "daily",
+      "date": "2026-12-20",
+      "difficulty": "δύσκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-20.json"
+    },
+    {
+      "id": "2026-12-19",
+      "collection": "daily",
+      "date": "2026-12-19",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-19.json"
+    },
+    {
+      "id": "2026-12-18",
+      "collection": "daily",
+      "date": "2026-12-18",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-18.json"
+    },
+    {
+      "id": "2026-12-17",
+      "collection": "daily",
+      "date": "2026-12-17",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-17.json"
+    },
+    {
+      "id": "2026-12-16",
+      "collection": "daily",
+      "date": "2026-12-16",
+      "difficulty": "εύκολο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-16.json"
+    },
+    {
+      "id": "2026-12-15",
+      "collection": "daily",
+      "date": "2026-12-15",
+      "difficulty": "μέτριο",
+      "author": "Η σύνταξη",
+      "size": 15,
+      "words": 68,
+      "file": "puzzles/2026-12-15.json"
+    }
+  ]
 }
